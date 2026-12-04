@@ -16,9 +16,9 @@
 ## Current Skills
 
 ```text
-Python       [█████░░░░░] 50%
-Linux / Bash [████░░░░░░] 40%
-Git / GitHub [█████░░░░░] 50%
+Python       50%
+Linux / Bash 40%
+Git / GitHub 50%
 ```
 
 ---

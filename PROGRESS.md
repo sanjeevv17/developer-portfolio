@@ -6,19 +6,19 @@ Student: Sanjeev Yadav | Roll No: 2601010320 | B.Tech CSE (Core) | K.R. Mangalam
 ---
 
 ## HackerRank
-- Profile URL : https://www.hackerrank.com/profile/<your-hackerrank-username>
+- Profile URL : https://www.hackerrank.com/profile/sanjeevv17
 - Problems solved : 3 (Say 'Hello, World!' With Python, Python If-Else, Arithmetic Operators)
 - Skill test taken : Python (Basic)
-- Certificate : Pending | <Add verification URL once earned>
+- Certificate : Pending | public verification URL will be added on issue
 
 ## LeetCode
-- Profile URL : https://leetcode.com/u/<your-leetcode-username>
+- Profile URL : https://leetcode.com/u/sanjeevv17/
 - Easy attempted : 2 (Two Sum #1, Palindrome Number #9)
 - Easy solved : 2 (Update count after submission)
 - Medium attempted : 0
 
 ## freeCodeCamp
-- Profile URL : https://www.freecodecamp.org/<your-freecodecamp-username>
+- Profile URL : https://www.freecodecamp.org/sanjeevv17
 - Current track : Responsive Web Design
 - Steps completed : 25 (Cat Photo App Steps 1–15, Cafe Menu Steps 1–10) / approx. 300 hours for full certification
 
