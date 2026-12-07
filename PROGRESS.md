@@ -20,8 +20,9 @@ Student: Sanjeev Yadav | Roll No: 2601010320 | B.Tech CSE (Core) | K.R. Mangalam
 
 ## freeCodeCamp
 - Profile URL : https://www.freecodecamp.org/fcc-144dbac8-5ae1-40b9-8a5c-861e5a444bc7
-- Current track : Responsive Web Design
-- Steps completed : 0 (profile created) / approx. 300 hours for full certification
+- Current track : Responsive Web Design (Basic HTML and HTML5)
+- Steps completed : 4 (Say Hello to HTML Elements, Headline with the h2 Element, Inform with the Paragraph Element, Fill in the Blank with Placeholder Text)
+- Curriculum progress : 14% of Basic HTML and HTML5
 
 ---
 
