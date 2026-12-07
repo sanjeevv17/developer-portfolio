@@ -1,5 +1,5 @@
 # Coding Platform Progress Tracker
-# Updated: 2026-12-04
+# Updated: 2026-12-07
 
 Student: Sanjeev Yadav | Roll No: 2601010320 | B.Tech CSE (Core) | K.R. Mangalam University
 
@@ -7,8 +7,9 @@ Student: Sanjeev Yadav | Roll No: 2601010320 | B.Tech CSE (Core) | K.R. Mangalam
 
 ## HackerRank
 - Profile URL : https://www.hackerrank.com/profile/sanjeevv17
-- Problems solved : 3 (Say 'Hello, World!' With Python, Python If-Else, Arithmetic Operators)
-- Skill test taken : Python (Basic)
+- Problems solved : 6 (Say 'Hello, World!' With Python, Python If-Else, Arithmetic Operators, Python: Division, Loops, Print Function)
+- Points : 65 / 70 (first Python star earned)
+- Skill test taken : Not yet attempted
 - Certificate : Pending | public verification URL will be added on issue
 
 ## LeetCode
@@ -18,15 +19,15 @@ Student: Sanjeev Yadav | Roll No: 2601010320 | B.Tech CSE (Core) | K.R. Mangalam
 - Medium attempted : 0
 
 ## freeCodeCamp
-- Profile URL : https://www.freecodecamp.org/sanjeevv17
+- Profile URL : https://www.freecodecamp.org/fcc-144dbac8-5ae1-40b9-8a5c-861e5a444bc7
 - Current track : Responsive Web Design
-- Steps completed : 25 (Cat Photo App Steps 1–15, Cafe Menu Steps 1–10) / approx. 300 hours for full certification
+- Steps completed : 0 (profile created) / approx. 300 hours for full certification
 
 ---
 
 ## Weekly Goals (update every Monday)
 Week of 2026-12-07:
-- [ ] 3 HackerRank Python problems
+- [x] 3 HackerRank Python problems
 - [ ] 1 LeetCode Easy problem
 - [ ] 10 freeCodeCamp steps
 
